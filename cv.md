@@ -5,110 +5,88 @@ permalink: /cv/
 description: CV of Aaron McCollough.
 ---
 
-## Key Skills 
+## Professional Summary
 
-* Experienced editor (including copy editing, developmental editing, and scholarly editing)
-* Experienced writer (including persuasive copy written across varied genres and formats for diverse audiences with specialized goals) 
-* Experienced project manager (including work with multiple stakeholders inside and outside organization) 
-* Significant, proven experience as a member of a team and a technical lead; positive interpersonal skills and a customer-service orientation, particularly with clients from a wide variety of cultures
+Scholarly communications strategist, product director, and former academic librarian with over 15 years of experience across research libraries, university presses, and open-source publishing platforms. Experienced in managing institutional library relationships and renewal cycles, coordinating cross-functional outreach calendars with marketing and sales teams, and building collective-funding and open-access publishing models. Well versed in both library collection priorities and vendor sustainability realities, including conducting WCAG and Section 508 accessibility audits, authoring VPATs for university procurement, and representing partner interests in international open-source governance.
 
-## Education 
+## Core Competencies & Tools
+
+* **Partnership & portfolio operations:** Institutional account retention and renewals, multi-stakeholder negotiation, vendor and platform evaluation, partner onboarding, program budgeting and sustainability
+* **Scholarly communication & collections:** Open-access publishing models, collective library funding, institutional repositories, library publishing workflows, collection development, academic acquisitions (100+ titles/year)
+* **Procurement readiness & accessibility:** University procurement compliance, WCAG 2.1/2.2 and Section 508 auditing, VPAT authorship, plain-language documentation, self-service knowledge bases
+* **Outreach & community engagement:** Cross-functional marketing calendar coordination, consortial fundraising, stakeholder reporting, open-source governance (CERN/Zenodo InvenioRDM community)
+* **Platforms & workplace tools:** Google Workspace (Docs, Sheets, Slides), Microsoft Office (Word, Excel, PowerPoint), SharePoint, client ticketing workflows (Jira, GitHub), OJS, OMP, InvenioRDM, Samvera/Hyku, Scalar, InDesign
+
+## Professional Experience
+
+### Product Director, Repositories
+Ubiquity Press / Paradigm Publishing Services <br>
+Remote.  August 2022 – present
+
+* Manage ongoing institutional relationships, service priorities, and account retention across a portfolio of hosted university and research library repository clients, balancing development for new institutional sales against legacy client needs
+* Led the migration of 15 institutional repository clients from Samvera/Hyku to InvenioRDM, working directly with library stakeholders to adopt a standardized metadata schema, improve interoperability, and align on realistic rollout schedules
+* Coordinate regular cross-functional planning with marketing and sales teams to maintain shared outreach calendars, shape product messaging, and ensure repository offerings receive sustained promotional visibility
+* Represent Ubiquity/Paradigm within the CERN- and Zenodo-anchored InvenioRDM open-source community, collaborating with international library and research institutions to align shared roadmap priorities
+* Conduct hands-on WCAG 2.1/2.2 accessibility audits, author VPATs to support university procurement and license renewal reviews, and maintain the client-facing repository knowledge base
+
+### Head of Partner Success / Editorial Account Manager
+Ubiquity Press / Paradigm Publishing Services <br>
+Remote.  October 2019 – August 2022
+
+* Managed day-to-day institutional partner relationships, onboarding, and renewal readiness across hosted Open Journal Systems (OJS) and institutional repository product lines, translating client workflow needs into clear service and product priorities
+* Designed and automated the company's first client-facing support ticketing workflow connecting partner requests with internal queues (Jira/GitHub), and built a self-service knowledge base that reduced repeat support inquiries
+* Took ownership of accessibility compliance across all company product lines, performing audits and authoring VPATs that cleared procurement hurdles for major university partners
+
+### Director, GMU Press and Mason Publishing
+George Mason University <br>
+Fairfax, VA.  February 2018 – October 2019
+
+* Directed a university publishing portfolio spanning institutional repositories, digital and e-book production, and peer-reviewed scholarly monograph acquisitions, balancing scholarly mission with operational and budget sustainability
+
+### Technical Writer IV and Contract Technical Lead
+PalTech, Inc. (Foreign Service Institute / U.S. Department of State) <br>
+Arlington, VA.  October 2016 – February 2018
+
+* Partnered with developers, instructional designers, and subject-matter experts on the Diplomatic Mastery pilot to deliver client-facing status reports and system specifications, while leading a QA team verifying Section 508 accessibility compliance
+
+### Head, Scholarly Communication and Publishing Unit
+University of Illinois at Urbana-Champaign, University Library <br>
+Urbana, IL.  August 2015 – September 2016
+
+* Led a library-based scholarly communications unit, defining technical and program requirements and managing development staff to implement Open Journal Systems (OJS), Open Monograph Press (OMP), and Scalar for campus publishing partners
+* Managed publishing workflows and chaired the Publications and Workflows Working Group for the Andrew W. Mellon Foundation–funded Publishing Without Walls digital publishing initiative
+
+### Editorial Director
+University of Michigan Press <br>
+Ann Arbor, MI.  November 2012 – June 2015
+
+* Led an eight-person editorial team (five acquisitions editors and three editorial assistants) overseeing the acquisition, contracting, and publication of 100+ scholarly titles annually, while personally acquiring and editing 25+ titles per year
+
+### English Literature & Comparative Literature Subject Specialist
+University of Michigan Library <br>
+Ann Arbor, MI.  2010 – 2012
+
+* Served as faculty liaison and collection development librarian for the Departments of English Language & Literature and Comparative Literature at Hatcher Graduate Library, managing subject budgets and evaluating print and electronic offerings
+
+### Project Outreach Librarian, Text Creation Partnership (EEBO-TCP)
+University of Michigan Library <br>
+Ann Arbor, MI.  2009 – 2010
+
+* Coordinated consortial library outreach, fundraising, and budgeting within the U-M Library Scholarly Publishing Office for the Early English Books Online partnership with ProQuest (the world's largest TEI-encoded digital corpus), securing over $1 million in partner-library commitments for Phase II under a five-year commercial-to-Creative Commons open-access model
+
+### University Teaching
+The University of Michigan, The University of Iowa, North Carolina State University <br>
+September 1998 – May 2009
+
+* Taught English Literature, Composition and Rhetoric, and Creative Writing; served as undergraduate curriculum advisor (Michigan)
+
+## Education
 
 * Ph.D., English Literature, The University of Michigan, 2007
 * M.A., English Literature, The University of Michigan, 2002
 * M.F.A., Creative Writing, The University of Iowa Writers’ Workshop, 2001
 * M.A., English, North Carolina State University, 1998
 * B.A., English, magna cum laude, The University of the South, 1994
-
-## Professional Work Experience
-
-### Scholarly Communication and Open Access Publishing Lead 
-George Mason University, Fenwick Library <br>
-Fairfax, VA.  February 2018 – present
-
-Provides leadership, education, and compliance assistance on copyright and fair use issues, administers and promotes the open access publishing fund, promotes awareness of and assists in the development of open educational resources, and provides editorial assistance to the George Mason University Press.
-
-### Senior QA Specialist
-PalTech, Inc., Foreign Service Institute’s (FSI) Instructional Support Division <br>
-Arlington, VA.  June 2017 – February 2018
-
-The Instructional Support Division in the Department of State's Foreign Service Institute develops and delivers instructional design and technology-based training tools, including eLearning and multimedia courses and products
-
-As the Contract Technical Lead for Quality Assurance, my work focuses on the following tasks and roles:
-
-* Guide team of contractors in delivering QA service following industry standard and USG web development policies and standards
-* Directly support government client through consistently documenting, tracking and reporting project status and portfolio development
-* Manage maintenance portfolio (tracking issues reported, following up with developers and PMs on solutions, going back to the Help Desk for more information, and sometimes directly contacting the student for more details) 
-* Review and edit storyboards, providing written feedback to instructional designer and client. (Highly skilled in detail-oriented documentation, with significant abilities in communicating with Subject Matter Experts and programmers in tactful manner)
-* Identify, analyze, troubleshoot, verify, and submit software defects following established QA processes and procedures through Gemini software
-* Interact with HelpDesk personnel and protocols to identify and resolve courseware issues
-* Test eLearning software for multiple browser compliancy on a variety of browsers and multiple operating systems
-* Collaborate with a learning management system team to ensure that all courses and products are SCORM and 508 compliant and work optimally in the learning management system as well as other web-based platforms
-* Collaborate with a learning management system team to acesss and review courses and surveys in a production environment
-
-### Technical Writer IV
-PalTech, Inc., Foreign Service Institute’s (FSI) Instructional Support Division <br>
-Arlington, VA.  October 2016 – May 2017
-
-* Served as dedicated technical writer for Diplomatic Mastery blended learning pilot
-* Worked individually and in teams of instructional designers, graphic designers, developers, and subject matter experts to create course materials, document system requirements, craft marketing copy and internal reports
-* Served as SharePoint administrator for all division sites
-* Created and populated new sites, managed permissions, developed automated workflows for improving organization and intra-office processes
-* Provided quality assurance and copy editing for FSI-developed eLearning instruction modules
-
-### Head, Scholarly Communication and Publishing Unit
-University of Illinois at Urbana-Champaign, University Library <br>
-Urbana-Champaign, IL.  August 2015 – September 2016
-
-* Launched library publishing initiative (Illinois Open Publishing Network [IOPN])
-* Advocated, in scholarly writing, social media, and public meetings, for Open Access to scholarly research [that is, global access to the scholarly record with minimal restrictions] as a matter of institutional, statutory, and federal policy 
-* Created all publishing workflows, policies, and draft legal documentation for library publishing initiatives
-* Recruited and edited high quality scholarly content for open digital publishing environment
-* Coordinated institutional repository program
-* Oversaw implementation and customization of publishing platform tool-chain (comprising existing open-source tools)
-* Coordinated Publications & Workflows Working Group as part of Andrew W. Mellon Foundation-funded Publishing Without Walls grant project
-* Hired and managed team of five librarians and staff members
-
-### Editorial Director, University of Michigan Press
-University of Michigan – Michigan Publishing <br>
-Ann Arbor, MI. November 2012 – June 2015
-
-* Coordinated all editorial decision-making for Tier 2 university press
-* Personally guided 25+ academic titles through acquisition, peer-review, and editorial processes per year
-* Advocated, in scholarly writing, social media, and public meetings, for Open Access to scholarly research as a matter of institutional, statutory, and federal policy  
-* Oversaw editorial department budget 
-* Managed team of 4 acquisitions editors and 1 open access journals coordinator
-* Led creation of Maize Books, open access book publishing imprint (http://www.maizebooks.org/)
-* Regularly consulted with a network of scholars and advisors in relevant disciplines at the University of Michigan and universities around the world
-
-### Librarian for English Literature & Comparative Literature
-University of Michigan – Hatcher Graduate Library <br>
-Ann Arbor, MI. July 2010 – October 2012
-
-* Liaised with English department and Comparative Literature department
-* Taught upper-level library instruction sessions; consulted on undergraduate library instruction policies
-* Conducted grant-supported scholarly research on library instruction methods
-* Performed reference duties (specialized meetings with faculty/graduate students and general reference shifts)
-* Selected for English Literature and Comparative Literature Collections
-* Served as member on relevant library committees
-
-### Text Creation Partnership (TCP) Outreach Librarian
-University of Michigan Library – Scholarly Publishing Office <br>
-Ann Arbor, MI. July 2009 – June 2010
-
-* Raised TCP awareness among scholars locally, nationally, and internationally through outreach efforts, including public speaking engagements, direct marketing, and website-based promotion
-* Raised ~$1M in one fiscal year, funding 4 subsequent years of text encoding for Early English Books Online (EEBO) digital images
-* Projected annual budgets and monitored month-to-month budgets
-* Coordinated legal and financial transactions between partners, TCP, library budget office, and general counsel
-
-### University Teaching
-The University of Michigan, The University of Iowa, North Carolina State University
-
-September 1998 - May 2009
-
-* Taught multiple sections of English Literature, Composition and Rhetoric, and Creative Writing classes, focusing on making specialized concepts and conventions legible to undergraduate students
-* Served as undergraduate curriculum advisor (Michigan)
-* Consistently received positive student evaluations
 
 ## Selected Publications
 
@@ -139,15 +117,8 @@ September 1998 - May 2009
 * “The Once and Future Publishing Library,” The Charleston Library Conference (Charleston, South Carolina, November 6, 2015)
 * “Publishing Libraries Collaborating At and For Scale,” Library Publishing Coalition Forum (Portland, Oregon, March 30, 2015)
 * “The Library as Publisher: Details, Practice, and Potential Outcomes,” Society for Scholarly Publishing Charleston Pre-conference workshop (Charleston, South Carolina, November 5, 2014)
-* “Examining the Economic Infrastructure of Scholarly Publishing,” University of Wisconsin Scholarly Publishing Symposium: Examining Publishing in the 21stt Century (Madison, Wisconsin, October 30, 2014)
+* “Examining the Economic Infrastructure of Scholarly Publishing,” University of Wisconsin Scholarly Publishing Symposium: Examining Publishing in the 21st Century (Madison, Wisconsin, October 30, 2014)
 * “Scholar, Maker, Creator: New Humanities Conversations,” Virginia Commonwealth University Digital Pragmata series (Richmond, Virginia, April 8, 2014)
 * “E Before P,” A panel on electronic publishing, Association of American University Presses (Boston, June 21, 2013)
 * “Putting Research under a Microscope: Teaching ‘Micro-Level’ Information Use in First-Year Writing” Library Orientation Exchange (Nashville, Tennessee, May 3, 2013)
 * "The Library's Role in Introducing Digital Humanities," Michigan Library Association 2012 Academic Libraries Conference (Ann Arbor, May 10, 2012)
-
-## Software & Tool Experience
-
-* Microsoft suite: SharePoint (including Designer), Word, Excel, Visio, PowerPoint, InfoPath
-* Project Management/Collaboration Tools: Atlassian suite, Gemini, Trello, AirTable, slack, Google Apps
-* CMS: Jekyll/Github Pages, WordPress, Drupal
-* Code: HTML, CSS, Markdown
