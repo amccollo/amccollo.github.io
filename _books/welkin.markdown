@@ -6,6 +6,7 @@ place: Boise, ID
 year: 2002
 img: /img/welkinweb.jpg
 description: Welkin, poems by Aaron McCollough (Ahsahta Press, 2002).
+redirect_from: /books/1_project/
 ---
 
 > “Aaron McCollough has reclaimed (that is, radically reclaimed) a certain ancientness of praise and quest, credence and address, for our fractured present. The resulting poems resonate with a singular music, urgency, and substance.”

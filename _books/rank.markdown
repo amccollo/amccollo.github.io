@@ -6,6 +6,7 @@ place: Iowa City, IA
 year: 2015
 img: /img/RankCover.png
 description: Rank, poems by Aaron McCollough (University of Iowa Press, 2015).
+redirect_from: /books/6_project/
 ---
 
 > “Rank has dark fumes, but it’s rich as loam, with a propulsive power inside: the thorny terror that ends in a scarlet flower. McCollough’s tight verses crackle and chime—sonically rich and lexically wild—their syllables so deeply cast you can almost hear other syllables in them, worlds within worlds. Bones clacking and muscles moaning, their physicality makes meaning audible, and the pain becomes prayerful, ‘a rendition of, at least, eternity.’”

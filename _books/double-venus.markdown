@@ -6,6 +6,7 @@ place: Cambridge, UK
 year: 2003
 img: /img/doublevenusweb.jpg
 description: Double Venus, poems by Aaron McCollough (Salt Publishing, 2003).
+redirect_from: /books/2_project/
 ---
 
 > “Aaron McCollough knows that America and Thanatos are hiding something. His poetry uses all manner of devices, determined to find out what and where it is among concrete things and living creatures with their riotous emblems. And sings when a song is called for.”
