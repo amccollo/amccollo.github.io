@@ -19,9 +19,6 @@ paginate_path: "/blog/page:num/"
 
 
 collections:
-  portfolio:
-    output: true
-    permalink: /portfolio/:path/
   books:
     output: true
     permalink: /books/:path/
