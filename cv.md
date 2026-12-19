@@ -100,6 +100,7 @@ September 1998 – May 2009
 
 #### _Creative Works_
 
+* McCollough, Aaron. Salms, University of Iowa Press, Kuhl House Poets, Iowa City, Iowa, 2024
 * McCollough, Aaron. Rank, University of Iowa Press, Kuhl House Poets, Iowa City, Iowa, 2015
 * McCollough, Aaron. Underlight, Ugly Duckling Presse, Brooklyn, New York, 2012
 
