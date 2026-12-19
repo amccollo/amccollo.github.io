@@ -1,19 +1,12 @@
 ---
 layout: default
 ---
-<div class="post">
-
-  {% if page.title == "cv" %}
-   <!-- don't load page title on cv -->
-  {% else %}
-   <header class="post-header">
-     <h1 class="post-title">{{ page.title }}</h1>
-     <h5 class="post-description">{{ page.description }}</h5>
-   </header>
-{% endif %}
-
-  <article class="post-content">
+<article class="wrap page">
+  <header class="page-header">
+    <h1 class="page-title">{{ page.title }}</h1>
+    {% if page.intro %}<p class="page-intro">{{ page.intro }}</p>{% endif %}
+  </header>
+  <div class="prose">
     {{ content }}
-  </article>
-
-</div>
+  </div>
+</article>

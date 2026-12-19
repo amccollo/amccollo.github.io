@@ -1,19 +1,9 @@
 ---
-
 layout: page
-title: cv
+title: Curriculum vitae
 permalink: /cv/
-
+description: CV of Aaron McCollough.
 ---
-
-<a href="http://aaronmccollough.com">about</a>
-
-# AARON McCOLLOUGH
-
-> amccollo71@gmail.com
-
-
-
 
 ## Key Skills 
 

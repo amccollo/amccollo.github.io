@@ -1,7 +1,5 @@
 ---
-layout: post
-title: Underlight_2 in Boston Review
-description: a project that redirects to another website
-img:
+title: Underlight 2
+venue: Boston Review
 redirect: https://bostonreview.net/mccollough-underlight-2.php
---- 
+---
