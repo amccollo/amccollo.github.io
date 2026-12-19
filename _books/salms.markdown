@@ -28,3 +28,4 @@ redirect_from: /books/7_project/
 ### From this book
 
 - [“Not at Duino” at Poetry Daily](https://poems.com/poem/not-at-duino/)
+- [Poems in *Talisman* 44](https://talismanarchive3a.weebly.com/aaron-mccollough.html)
