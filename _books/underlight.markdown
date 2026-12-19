@@ -6,6 +6,7 @@ place: Brooklyn, NY
 year: 2012
 img: /img/Underlight-front-cover-giant.jpg
 description: Underlight, poems by Aaron McCollough (Ugly Duckling Presse, 2012).
+redirect_from: /books/5_project/
 ---
 
 > “Aaron McCollough’s poetry is a living system that is one part the assaulted world and one part the world’s conscious surveyor. In Underlight ‘a private sorrow drapes’ revealing an ecology of disappointment where the poet reports ‘hearing at least feels like holding and where else does it go.’ While the music here plumbs various shapes a final hour can take, it also insists we should never agree to an end without first having our most heartfelt say, ‘Making love, we used the dark for leverage.’ Underlight is full of such impossible machines all doing emergency work.”

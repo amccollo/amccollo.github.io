@@ -6,6 +6,7 @@ place: Boise, ID
 year: 2006
 img: /img/littleease.jpg
 description: Little Ease, poems by Aaron McCollough (Ahsahta Press, 2006).
+redirect_from: /books/3_project/
 ---
 
 > “In these poems, there’s what hovers around the ear and how that is or isn’t the self. They remind me of my upper and lower limits, and how song’s limits relate to what’s around. How to sound out domesticity, singularity, the nation? Each a freedom or a prison-house (‘little ease’ there), but the song skillfully binds them and releases them by ‘plant[ing] it round with//…sweet Lyric Song.’”
