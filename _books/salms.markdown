@@ -24,3 +24,7 @@ redirect_from: /books/7_project/
 ### Buy this book
 
 - [University of Iowa Press](https://uipress.uiowa.edu/books/salms)
+
+### From this book
+
+- [“Not at Duino” at Poetry Daily](https://poems.com/poem/not-at-duino/)
