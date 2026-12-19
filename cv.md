@@ -6,12 +6,11 @@ permalink: /cv/
 
 ---
 
-<a href="http://aaronmccollough.com">about</a>  <a href="http://aaronmccollough.com/CVfolder/cv.pdf">pdf version</a>
+<a href="http://aaronmccollough.com">about</a>
 
 # AARON McCOLLOUGH
 
-> 1800 R Street, NW Apt 208, Washington, DC 20009 <br>
-> 734-255-1083 | amccollo71@gmail.com
+> amccollo71@gmail.com
 
 
 
