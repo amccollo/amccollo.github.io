@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<article class="wrap book">
+  <div class="book-cover">
+    <img src="{{ site.baseurl }}{{ page.img }}" alt="Cover of {{ page.full_title | default: page.title }}">
+  </div>
+  <div class="book-body">
+    <p class="eyebrow"><a href="{{ site.baseurl }}/books/">Books</a></p>
+    <h1 class="book-title">{{ page.full_title | default: page.title }}</h1>
+    <p class="book-meta">{{ page.press }}, {{ page.place }}, {{ page.year }}</p>
+    <div class="prose">
+      {{ content }}
+    </div>
+  </div>
+</article>

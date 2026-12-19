@@ -1,0 +1,9 @@
+{% assign poems = site.poetry | sort: 'date' | reverse %}
+<ul class="poem-list">
+  {% for poem in poems %}
+  <li>
+    <a href="{{ poem.redirect | default: poem.url }}">{{ poem.title }}</a>
+    <span>{{ poem.venue }}, {{ poem.date | date: '%Y' }}</span>
+  </li>
+  {% endfor %}
+</ul>

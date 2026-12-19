@@ -1,33 +1,42 @@
 ---
 layout: default
+title: Aaron McCollough
 ---
+<section class="wrap hero">
+  <div class="hero-text">
+    <h1 class="hero-name">Aaron<br><em>McCollough</em></h1>
+    <p class="hero-bio">Poet, writer and publisher, raised in Tennessee. Head of Partner Success at Ubiquity Press and co-publisher, with Karla Kelsey, of <a href="http://splitleveltexts.org/">SplitLevel Texts</a>.</p>
+    <a class="button" href="{{ site.baseurl }}/books/">See the books</a>
+  </div>
+  <div class="hero-covers" aria-hidden="true">
+    <img class="hero-cover-back" src="{{ site.baseurl }}/img/Underlight-front-cover-giant.jpg" alt="">
+    <img class="hero-cover-front" src="{{ site.baseurl }}/img/RankCover.png" alt="">
+  </div>
+</section>
 
-<div class="header-bar">
-  <h1>Aaron McCollough</h1>
-  <h2>poet. writer. publisher.</h2>
-  <br/>
-  <hr>
-  <br/>
-</div>
+<section class="band">
+  <div class="wrap quote-row">
+    <p class="eyebrow">On <em>Underlight</em></p>
+    <blockquote class="feature-quote">
+      <p>“I am blinded by this book’s dark beauty, its careful precision, its generous offerings. I cannot look away.”</p>
+      <footer>Sasha Steensen</footer>
+    </blockquote>
+  </div>
+</section>
 
-<img class="col one right" src="/img/prof_pic.jpg">
+<section class="wrap section" id="books">
+  <h2 class="section-title">Books</h2>
+  {% include book-grid.html %}
+</section>
 
-<br/>
-Aaron McCollough was raised in Tennessee. He currently works as Head of Partner Success at Ubiquity Press. He has over 10 years of experience in publishing, editorial, and professional writing fields. He is co-pubslisher, with Karla Kelsey, of <a href="http://splitleveltexts.org/">SplitLevel Texts</a>.
-
-<br/>
-<hr/>
-<br/>
-<span class="contacticon center">
-	<a href="mailto:amccollo71@gmail.com"><i class="fa fa-envelope-square"></i></a>
-	<a href="https://github.com/amccollo" target="_blank"><i class="fa fa-github-square"></i></a>
-	<a href="https://www.linkedin.com/in/aaron-mccollough-8b038216/" target="_blank"><i class="fa fa-linkedin-square"></i></a>
-	<a href="https://www.instagram.com/themanatomies" target="_blank"><i class="fa fa-instagram"></i></a>
-	<a href="https://twitter.com/rondol?lang=en" target="_blank"><i class="fa fa-twitter-square"></i></a>
-</span>
-
-<div class="col three caption">
-Please direct all correspondence to: <a href="mailto:amccollo71@gmail.com">amccollo71@gmail.com</a></div>
-
-
-
+<section class="wrap section two-col">
+  <div id="poems">
+    <h2 class="section-title small">Poems online</h2>
+    {% include poem-list.html %}
+  </div>
+  <div id="work">
+    <h2 class="section-title small">Publishing</h2>
+    <p class="lede">Editorial director at the University of Michigan Press, founder of the Illinois Open Publishing Network, open-access lead at George Mason University, and now partner success at Ubiquity Press.</p>
+    <a href="{{ site.baseurl }}/cv/">Read the CV</a>
+  </div>
+</section>

@@ -1,26 +1,11 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
   {% include head.html %}
-
   <body>
-{% if page.title == "cv" %}
-   <!-- don't load header on cv -->
- {% else %}
-  {% include header.html %}
-{% endif %}
-<div class="page-content">
-<div class="wrapper">
-{{ content }}
-</div>
-</div>
-{% if page.title == "cv" %}
-  <!-- don't load footer on cv -->
-{% else %}
-  {% include footer.html %}
- {% endif %}
-
-
+    {% include header.html %}
+    <main>
+      {{ content }}
+    </main>
+    {% include footer.html %}
   </body>
-
 </html>
