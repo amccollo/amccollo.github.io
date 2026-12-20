@@ -82,11 +82,11 @@ September 1998 – May 2009
 
 ## Education
 
-* Ph.D., English Literature, The University of Michigan, 2007
-* M.A., English Literature, The University of Michigan, 2002
-* M.F.A., Creative Writing, The University of Iowa Writers’ Workshop, 2001
-* M.A., English, North Carolina State University, 1998
-* B.A., English, magna cum laude, The University of the South, 1994
+* Ph.D., English Literature, The University of Michigan
+* M.A., English Literature, The University of Michigan
+* M.F.A., Creative Writing, The University of Iowa Writers’ Workshop
+* M.A., English, North Carolina State University
+* B.A., English, magna cum laude, The University of the South
 
 ## Selected Publications
 
