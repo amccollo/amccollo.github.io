@@ -29,3 +29,6 @@ redirect_from: /books/7_project/
 
 - [“Not at Duino” at Poetry Daily](https://poems.com/poem/not-at-duino/)
 - [Poems in *Talisman* 44](https://talismanarchive3a.weebly.com/aaron-mccollough.html)
+- [“The Wonderful Wood, A Mirror” in *Annulet*](https://annuletpoeticsjournal.com/Aaron-McCollough-The-Wonderful-Wood-A-Mirror)
+- [“The Wounded Swan, A Mirror” in *Annulet*](https://annuletpoeticsjournal.com/Aaron-McCullough-The-Wounded-Swan-A-Mirror)
+- [“The Black Dog, A Mirror” in *Annulet*](https://annuletpoeticsjournal.com/Aaron-McCollough-The-Black-Dog-A-Mirror)
